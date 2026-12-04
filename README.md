@@ -24,7 +24,7 @@
           <p align="center">
           $\color{#ff9635}{\textsf{he/him . mlm ⋆˙⟡ 18y }}$ <br>
           <p align="center">
-          $\color{#ff9635}{\textsf{ENFP sx/so 269 2w1 sang-chol}}$ <br>
+          $\color{#ff9635}{\textsf{ENFP sx/so 269 2w1 sang-mel}}$ <br>
           <p align="center">
           $\color{#ff9635}{\textsf{post hardcore emo}}$ <br>
           <br>
